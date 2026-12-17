@@ -272,9 +272,9 @@ const ujjwal = {
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ujjwal0192&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=00D9FF&bg_color=0d1117&title_color=00D9FF&icon_color=7928CA&text_color=ffffff&ring_color=7928CA"/>
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=ujjwal0192&show_icons=true&theme=tokyonight&include_all_commits=true&border_color=00D9FF&bg_color=0d1117&title_color=00D9FF&icon_color=7928CA&text_color=ffffff&ring_color=7928CA"/>
 &nbsp;&nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwal0192&layout=compact&langs_count=8&theme=tokyonight&border_color=00D9FF&bg_color=0d1117&title_color=00D9FF&text_color=ffffff"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwal0192&layout=compact&langs_count=8&theme=tokyonight&border_color=00D9FF&bg_color=0d1117&title_color=00D9FF&text_color=ffffff"/>
 
 </div>
 
@@ -294,28 +294,7 @@ const ujjwal = {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjwal0192&theme=tokyo-night&bg_color=0d1117&color=00D9FF&line=7928CA&point=FFD700&area=true&area_color=00D9FF&hide_border=false&border_color=00D9FF" width="100%"/>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--               CONTRIBUTION SNAKE ANIMATION                      -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ujjwal0192/ujjwal0192/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ujjwal0192/ujjwal0192/output/github-contribution-grid-snake.svg"/>
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ujjwal0192/ujjwal0192/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</picture>
-
-> 💡 **Setup tip:** Add a GitHub Actions workflow to auto-generate the snake animation.  
-> See [Platane/snk](https://github.com/Platane/snk) for the workflow file.
+<img src="https://ghchart.rshah.org/00D9FF/ujjwal0192" alt="Ujjwal's GitHub Contribution Chart" width="100%"/>
 
 </div>
 
