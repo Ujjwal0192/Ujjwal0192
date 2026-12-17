@@ -54,7 +54,6 @@ const ujjwal = {
 };
 ```
 
-- 🔭 Currently building **ShopNow** & **CollabSpace** — production MERN apps deployed on Render
 - 🌱 Sharpening **DSA** skills daily on LeetCode
 - 💡 Passionate about **RESTful APIs**, **JWT Auth** & **MVC Architecture**
 - 🎯 Goal: Ship production-ready, secure & scalable software systems
@@ -130,6 +129,69 @@ const ujjwal = {
 
 <div align="center">
 
+### 🛡️ SpendGuard — Full Stack Expense & Approval Workflow Platform
+
+</div>
+
+> **Production-grade React, Node.js & MySQL expense management system with state-machine approvals, audit logging, and concurrency safety**
+
+| Feature | Details |
+|---|---|
+| 🔐 **Auth & RBAC** | Secure authentication with role-based workflows across Employees, Managers, and Finance |
+| 🔄 **Claim Lifecycle** | Strict `claimStateMachine` enforcement for submissions, approvals, and rejections |
+| 🧾 **Audit & Reports** | Immutable audit log tracking, reporting endpoints, and streamed CSV exports |
+| 🛡️ **Concurrency & Safety** | Rate limiting, centralized validation/error handling, and automated concurrency test suites |
+| ⚡ **DB & Benchmarking** | Relational MySQL 8.4 schema with custom seeding, `EXPLAIN` query plans, and benchmark scripts |
+
+**Tech Stack:**
+<p>
+  <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+</p>
+
+<a href="https://github.com/Ujjwal0192/Spendguard">
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+---
+
+<div align="center">
+
+### ⚡ Mini-Redis — In-Memory Key-Value Store in Java
+
+</div>
+
+> **From-scratch Redis-compatible server built with Java 21, single-threaded NIO event loop, RESP protocol parsing, and AOF persistence**
+
+| Feature | Details |
+|---|---|
+| 🔌 **RESP Protocol** | Sealed `RespValue` model, `RespEncoder`, and stateful `RespDecoder` supporting partial frames & pipelining |
+| 🚀 **NIO Event Loop** | Single-threaded `ReactorServer` handling concurrent clients via per-connection read/write queues |
+| 🧠 **Storage & Eviction** | `KeyValueStore` built on `LinkedHashMap` with LRU eviction and active TTL expiry via `ExpiryEngine` |
+| 🧩 **Commands** | String (`SET`, `GET`, `DEL`, `EXISTS`, `INCR`, `EXPIRE`, `TTL`) and List (`LPUSH`, `RPUSH`, `LPOP`, `RPOP`, `LRANGE`) |
+| 💾 **AOF Persistence** | Append-only log (`AofWriter`) with `fsync` on mutating commands and startup recovery (`AofReplayer`) |
+
+**Tech Stack:**
+<p>
+  <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java_NIO-007396?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RESP_Protocol-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AOF_Persistence-181717?style=flat-square&logo=databricks&logoColor=white"/>
+</p>
+
+<a href="https://github.com/Ujjwal0192/Mini-Redis">
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+---
+
+<div align="center">
+
 ### 🛒 ShopNow — Full Stack E-Commerce Platform
 
 </div>
@@ -192,7 +254,7 @@ const ujjwal = {
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
 </p>
 
-<a href="https://github.com/ujjwal0192/NexTask">
+<a href="https://github.com/Ujjwal0192/Collabspace">
   <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 &nbsp;
